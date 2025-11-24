@@ -25,3 +25,17 @@ python chunker_example.py
 
 Detta processerar 200 filer från raw_files och genererar chunks till data/chunks/chunks.jsonl.
 
+### embedder_example.py
+En konkret implementation av embedding-processen med OpenAI's text-embedding-3-small modell.
+Används för att skapa vektorer av chunksen och spara dem till den formatet som den enkla vektordatabasen kräver.
+
+Funktioner:
+- Idempotent (kan köras flera gånger utan att göra om arbete)
+- Parallella anrop (snabbare bearbetning)
+- Sparar till `data/riksbank.se.csv`
+
+Kör med:
+```bash
+python embedder_example.py
+```
+Se till att du har `OPENAI_API_KEY` i din `.env` fil.
