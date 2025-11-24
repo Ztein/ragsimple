@@ -38,6 +38,8 @@ htmlcov/
 chunks/
 raw_files/*
 !raw_files/.gitkeep
+raw_files2/*
+!raw_files2/.gitkeep
 raw_files.zip
 data/*
 !data/.gitkeep
