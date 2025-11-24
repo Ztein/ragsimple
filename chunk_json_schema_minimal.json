@@ -1,0 +1,13 @@
+{
+    "chunk_id": "doc_001",
+    "text": "The actual content here",
+    "metadata": {
+      "source_url": "https://...",
+      "source_title": "Document title",
+      "section": "Section name",
+      "strategy": "structural_html",
+      "previous_chunk_id": "doc_000",
+      "next_chunk_id": "doc_002",
+      "token_count": 150
+    }
+  }

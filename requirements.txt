@@ -1,0 +1,14 @@
+requests
+beautifulsoup4
+tqdm
+tiktoken
+python-dotenv
+numpy
+pandas
+pytest
+fastapi
+uvicorn
+httpx
+openai
+pypdf
+streamlit
