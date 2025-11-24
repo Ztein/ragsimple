@@ -36,12 +36,12 @@ htmlcov/
 
 # Project Data - Ignorera skrapad och genererad data
 chunks/
-raw_files/*
+raw_files/
 !raw_files/.gitkeep
-raw_files2/*
+raw_files2/
 !raw_files2/.gitkeep
 raw_files.zip
-data/*
+data/
 !data/.gitkeep
 
 # Logs
